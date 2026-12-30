@@ -1,7 +1,6 @@
 
 
 SETUP
-
 - Vite + React (JavaScript), Vitest, React Testing Library, user-event, vitest-axe, prop-types, ESLint (react, react-hooks, jsx-a11y).
 - Folders in src: components/atoms, components/molecules, components/organisms, hooks, utils, styles, tests.
 - styles/tokens.css holds a monochrome corporate palette, one red error token and a 16px/32px spacing scale. No hex colors in any other file.
