@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{margin:0;font:1rem/1.5 system-ui,sans-serif;color:var(--ink);background:var(--page)}
+main{max-width:640px;margin:auto;padding:var(--s2) var(--s1)}
+.btn,.control{font:inherit;border:1px solid var(--ink);border-radius:4px;min-height:44px}
+.btn{padding:0 var(--s1);cursor:pointer}
+.btn-primary{background:var(--ink);color:var(--surface)}
+.btn-secondary{background:var(--surface);color:var(--ink);min-width:44px}
+.btn:disabled{background:var(--muted);cursor:wait}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.overlay{position:fixed;inset:0;display:grid;place-items:center;padding:var(--s1)}
+.backdrop{position:absolute;inset:0;background:var(--shade)}
+.dialog{position:relative;width:100%;max-width:480px;max-height:100%;overflow:auto;padding:var(--s2);background:var(--surface);border-radius:8px;overflow-wrap:anywhere}
+.dialog-head{display:flex;justify-content:space-between;gap:var(--s1);align-items:center}
+.field{display:grid;margin-bottom:var(--s1)}
+.control{width:100%;padding:8px var(--s1);border-color:var(--line)}
+.control[aria-invalid=true]{border:2px solid var(--error)}
+.error{color:var(--error);margin:0}
+.status{display:flex;gap:var(--s1);align-items:center}
+.spinner{width:16px;height:16px;border:2px solid var(--line);border-top-color:var(--ink);border-radius:50%;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+@media (prefers-reduced-motion:reduce){.spinner{animation:none}}
+.empty{color:var(--muted);border:1px dashed var(--line);padding:var(--s1)}
+ul{padding:0;list-style:none}
