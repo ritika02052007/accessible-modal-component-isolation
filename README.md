@@ -1,4 +1,4 @@
-# Accessible Modal Component Isolation (ENG-128742)
+# Accessible Modal Component Isolation 
 
 `npm install`, then `npm run dev`, `npm test`, `npm run lint`, `npm run build`.
 
